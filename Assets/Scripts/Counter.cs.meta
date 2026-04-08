@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 39a28cf2db74b42ca86068559cc7978b
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - numberText: {instanceID: 0}
+  - rainParticle: {instanceID: 0}
+  - buttonText: {instanceID: 0}
+  - rainAudioSource: {instanceID: 0}
+  - rainSound: {fileID: 8300000, guid: 7de59601c58bf4158b598ee2443a2726, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
